@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siegfred Obenza - Personal Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="blind-overlay" onclick="openBlinds()">
+        <div class="blind-slats">
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+            <div class="slat"></div>
+        </div>
+    </div>
+
+    <!-- Split-Screen Fixed Viewport Wrapper -->
+    <div class="split-viewport">
+        <!-- Left Fixed Brand & Intro Panel -->
+        <aside class="split-left">
+            <div class="left-content-inner">
+                <div class="logo">
+                    <span class="ambigram-container" data-text="SOB">
+                        <span class="ambigram-top">SOB</span>
+                        <span class="ambigram-bottom">SOB</span>
+                    </span>
+                </div>
+                
+                <div class="hero-left-text">
+                    <p class="greeting-sub">Welcome, I am</p>
+                    <h1>Siegfred Obenza</h1>
+                    <p class="hero-desc">Information Technology Student at Asia Pacific College, building a future in web development and cloud technologies.</p>
+                    <a href="#contact" class="btn">Get in Touch</a>
+                </div>
+
+                <nav class="nav-links-vertical">
+                    <a href="#hero">Overview</a>
+                    <a href="#skills">Skills & Badges</a>
+                    <a href="#projects">Project Showcase</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Right Scrolling Content Panel -->
+        <main class="split-right">
+            <section id="hero" class="content-panel">
+                <div class="hero-image-box">
+                    <div class="placeholder-photo">Photo Placeholder</div>
+                </div>
+            </section>
+
+            <section id="skills" class="content-panel">
+                <h2>Skills & Badges</h2>
+                <div class="stack-list">
+                    <div class="skill-card">HTML5 & CSS3 Architecture</div>
+                    <div class="skill-card">Data Structures</div>
+                    <div class="skill-card">Cloud Computing</div>
+                    <div class="skill-card">UI/UX Analytics</div>
+                    <div class="skill-card">JavaScript Ecosystem</div>
+                </div>
+            </section>
+
+            <section id="projects" class="content-panel">
+                <h2>Project Showcase</h2>
+                <div class="stack-list">
+                    <div class="project-card featured">
+                        <h3>Personal Profile Website</h3>
+                        <p>A responsive single-page site using strategic Flexbox and CSS Grid layout systems.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Cloud App Architecture</h3>
+                        <p>Designed scalable cloud infrastructure blueprints.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>UX Analytics Dashboard</h3>
+                        <p>User behavior data tracking and visualization UI.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer id="contact" class="footer-panel">
+                <div class="social-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Email</a>
+                </div>
+                <div class="copyright">
+                    &copy; 2026 Siegfred Vallejo Obenza. All rights reserved.
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        function openBlinds() {
+            const overlay = document.getElementById('blind-overlay');
+            overlay.classList.add('open');
+            setTimeout(() => {
+                overlay.style.display = 'none';
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
